@@ -1,0 +1,116 @@
+\documentclass[lualatex,ja=standard]{bxjsarticle}
+\usepackage{subfiles}
+
+% =========================================
+% 【重要】パス解決の設定
+% main.tex (src直下) からでも chapters/*.tex からでも
+% 自動的に includes フォルダを探しに行けるようにする
+% =========================================
+\makeatletter
+\providecommand*{\input@path}{}
+\g@addto@macro\input@path{{./includes/}{../includes/}}
+\makeatother
+% =========================================
+
+% 設定読み込み (フォルダ名は不要)
+\input{protocol.tex}
+\input{preamble.tex}
+
+\title{哲学まとめ}
+\author{上野優太}
+\date{\today}
+
+\begin{document}
+\maketitle
+% 章を追加したらここに \subfile を足す
+\subfile{chapters/ch01.tex}
+
+
+% ===== JPTeX auto: ch02 =====
+\clearpage%
+\label{jptex@pageStart@ch02}%
+\label{jptex@sectionBefore@ch02}
+\subfile{chapters/ch02.tex}
+
+
+
+% ===== JPTeX auto: ch03 =====
+\clearpage%
+\label{jptex@pageStart@ch03}%
+\label{jptex@sectionBefore@ch03}
+\subfile{chapters/ch03.tex}
+
+
+
+% ===== JPTeX auto: ch04 =====
+\clearpage%
+\label{jptex@pageStart@ch04}%
+\label{jptex@sectionBefore@ch04}
+\subfile{chapters/ch04.tex}
+
+
+
+% ===== JPTeX auto: ch05 =====
+\clearpage%
+\label{jptex@pageStart@ch05}%
+\label{jptex@sectionBefore@ch05}
+\subfile{chapters/ch05.tex}
+
+
+
+% ===== JPTeX auto: ch06 =====
+\clearpage%
+\label{jptex@pageStart@ch06}%
+\label{jptex@sectionBefore@ch06}
+\subfile{chapters/ch06.tex}
+
+
+
+% ===== JPTeX auto: ch07 =====
+\clearpage%
+\label{jptex@pageStart@ch07}%
+\label{jptex@sectionBefore@ch07}
+\subfile{chapters/ch07.tex}
+
+
+
+% ===== JPTeX auto: ch08 =====
+\clearpage%
+\label{jptex@pageStart@ch08}%
+\label{jptex@sectionBefore@ch08}
+\subfile{chapters/ch08.tex}
+
+
+
+% ===== JPTeX auto: ch09 =====
+\clearpage%
+\label{jptex@pageStart@ch09}%
+\label{jptex@sectionBefore@ch09}
+\subfile{chapters/ch09.tex}
+
+
+
+% ===== JPTeX auto: ch10 =====
+\clearpage%
+\label{jptex@pageStart@ch10}%
+\label{jptex@sectionBefore@ch10}
+\subfile{chapters/ch10.tex}
+
+
+
+% ===== JPTeX auto: ch11 =====
+\clearpage%
+\label{jptex@pageStart@ch11}%
+\label{jptex@sectionBefore@ch11}
+\subfile{chapters/ch11.tex}
+
+
+
+% ===== JPTeX auto: ch12 =====
+\clearpage%
+\label{jptex@pageStart@ch12}%
+\label{jptex@sectionBefore@ch12}
+\subfile{chapters/ch12.tex}
+
+
+\end{document}
